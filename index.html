@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EcoExpress</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>EcoExpress</h1>
+    <p>Lavandería autoservicio sostenible con enfoque ecológico</p>
+    <nav>
+      <a href="#inicio">Inicio</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#ventajas">Ventajas</a>
+      <a href="#compras">Precios</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="inicio" class="section">
+      <h2>Bienvenido a EcoExpress</h2>
+      <p>Tu ropa limpia, tu tiempo libre y el planeta agradecido. Somos una lavandería autoservicio ecológica, moderna y accesible para estudiantes y jóvenes trabajadores.</p>
+    </section>
+
+    <section id="servicios" class="section">
+      <h2>Servicios Disponibles</h2>
+      <div class="servicios">
+        <div class="card">
+          <img src="/images/lavadora.png" alt="Lavado">
+          <h3>Lavado Rápido</h3>
+          <p>Lavado ecológico con bajo consumo de agua y detergentes biodegradables.</p>
+          <p class="precio" id="precioLavado">$25.000</p>
+          <button onclick="agregarCarrito('Lavado Rápido', precioLavado)">Añadir al carrito</button>
+        </div>
+
+        <div class="card">
+          <img src="/images/secado_express.png" alt="Secado">
+          <h3>Secado Express</h3>
+          <p>Secado rápido con tecnología eficiente en energía.</p>
+          <p class="precio" id="precioSecado">$20.000</p>
+          <button onclick="agregarCarrito('Secado Express', precioSecado)">Añadir al carrito</button>
+        </div>
+
+        <div class="card">
+          <img src="/images/lavado_y_secado-removebg-preview.png" alt="Combo">
+          <h3>Combo Lavado + Secado</h3>
+          <p>Elige comodidad total con nuestro combo sostenible.</p>
+          <p class="precio" id="precioCombo">$40.000</p>
+          <button onclick="agregarCarrito('Combo Lavado + Secado', precioCombo)">Añadir al carrito</button>
+        </div>
+      </div>
+    </section>
+
+   <section id="ventajas" class="section">
+  <h2>Ventajas y Enfoque Ecológico</h2>
+  <div class="ventajas-contenedor">
+    <div class="ventaja">
+      <h3>Bajo consumo de agua y energía</h3>
+      <p>Nuestras máquinas de última generación reducen el uso de agua y electricidad, contribuyendo a la sostenibilidad ambiental.</p>
+    </div>
+    <div class="ventaja">
+      <h3>Tecnología digital</h3>
+      <p>Implementamos pagos en línea, códigos QR y un sistema de gestión eficiente para mejorar tu experiencia de servicio.</p>
+    </div>
+    <div class="ventaja">
+      <h3>Responsabilidad ambiental</h3>
+      <p>Usamos detergentes biodegradables y promovemos hábitos de consumo responsables en cada servicio que ofrecemos.</p>
+    </div>
+    <div class="ventaja">
+      <h3>Ubicación estratégica</h3>
+      <p>Nos encontramos cerca de universidades y zonas residenciales en Bogotá, garantizando comodidad y rapidez.</p>
+    </div>
+  </div>
+</section>
+
+    <section id="compras" class="section">
+      <h2>Simulación de Compra</h2>
+      <p>Agrega los servicios que desees y realiza tu pedido para domicilio o recogida en sede.</p>
+      <div id="carrito"></div>
+      <p id="total" class="total"></p>
+      <div class="boton-centro">
+        <button onclick="pagar()">Simular Pago 💳</button>
+      </div>
+    </section>
+
+    <section id="contacto" class="section">
+      <h2>Contáctanos</h2>
+      <form id="contactForm">
+        <input type="text" placeholder="Nombre completo" required>
+        <input type="email" placeholder="Correo electrónico" required>
+        <textarea rows="5" placeholder="Mensaje o solicitud"></textarea>
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 EcoExpress. Todos los derechos reservados.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
